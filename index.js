@@ -21,7 +21,7 @@ function info() {
   return {
     apiversion: "1",
     author: "FUV",       // TODO: Your Battlesnake Username
-    color: "#f50505", // TODO: Choose color
+    color: "#ed0505", // TODO: Choose color
     head: "fang",  // TODO: Choose head
     tail: "bolt",  // TODO: Choose tail
   };
